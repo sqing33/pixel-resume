@@ -55,7 +55,7 @@ export default function CharacterHeader({ data }: Props) {
         <div className="mb-1">
           <div className="text-xs mb-0.5 flex justify-between">
             <span style={{ color: '#ff6666' }}>HP</span>
-            <span>{data.hp * 50}/{data.hp * 50}</span>
+            <span>{data.hp}/5</span>
           </div>
           <div className="h-3 pixel-border" style={{ backgroundColor: '#1a1a2e' }}>
             <div
@@ -69,7 +69,7 @@ export default function CharacterHeader({ data }: Props) {
         <div className="mb-1">
           <div className="text-xs mb-0.5 flex justify-between">
             <span style={{ color: '#6666ff' }}>MP</span>
-            <span>{data.mp * 50}/{data.mp * 50}</span>
+            <span>{data.mp}/5</span>
           </div>
           <div className="h-3 pixel-border" style={{ backgroundColor: '#1a1a2e' }}>
             <div

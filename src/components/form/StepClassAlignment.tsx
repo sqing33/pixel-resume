@@ -17,6 +17,8 @@ export default function StepClassAlignment({ data, onUpdate }: Props) {
 
   const years = data.level ? data.level - 1 : 0;
 
+  const selectedClass = CLASS_LIST.find(c => c.id === data.primaryClass);
+
   return (
     <div className="space-y-6">
       {/* 主职业 */}
@@ -28,11 +30,12 @@ export default function StepClassAlignment({ data, onUpdate }: Props) {
           {CLASS_LIST.map(cls => (
             <button
               key={cls.id}
-              onClick={() => onUpdate({ primaryClass: cls.id })}
-              className="p-2 text-center pixel-border"
+              onClick={() => onUpdate({ primaryClass: cls.id, avatar: cls.id })}
+              className="p-2 text-center pixel-border relative group"
               style={{
                 backgroundColor: data.primaryClass === cls.id ? '#e2b714' : '#1a1a2e',
               }}
+              title={cls.description}
             >
               <div className="text-2xl">{cls.emoji}</div>
               <div className="text-xs mt-1" style={{
@@ -40,10 +43,25 @@ export default function StepClassAlignment({ data, onUpdate }: Props) {
               }}>
                 {cls.name}
               </div>
+              <div className="absolute left-0 right-0 top-full mt-1 p-2 text-xs pixel-border z-10 hidden group-hover:block"
+                style={{ backgroundColor: '#16213e', color: '#e2b714' }}>
+                {cls.description}
+              </div>
             </button>
           ))}
         </div>
       </div>
+
+      {/* 头像预览 */}
+      {selectedClass && (
+        <div className="text-center">
+          <div className="text-sm mb-2" style={{ color: '#8888aa' }}>角色头像</div>
+          <div className="inline-block pixel-border p-4" style={{ backgroundColor: '#1a1a2e' }}>
+            <div className="text-6xl">{selectedClass.emoji}</div>
+            <div className="text-sm mt-2" style={{ color: '#e2b714' }}>{data.name || '未命名'}</div>
+          </div>
+        </div>
+      )}
 
       {/* 副职业 */}
       <div>

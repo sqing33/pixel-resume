@@ -1,7 +1,6 @@
 'use client';
 
 import type { CharacterSheet } from '@/lib/types';
-import { PRESET_AVATARS } from '@/lib/levelCalc';
 
 interface Props {
   data: Partial<CharacterSheet>;
@@ -39,35 +38,6 @@ export default function StepBasicInfo({ data, onUpdate }: Props) {
           className="w-full pixel-border px-3 py-2"
           style={{ backgroundColor: '#1a1a2e' }}
         />
-      </div>
-
-      {/* 头像选择 */}
-      <div>
-        <label className="block text-sm mb-2" style={{ color: '#8888aa' }}>
-          像素头像
-        </label>
-        <div className="grid grid-cols-6 gap-2">
-          {PRESET_AVATARS.map(avatar => (
-            <button
-              key={avatar.id}
-              onClick={() => onUpdate({ avatar: avatar.id })}
-              className={`p-2 text-center pixel-border ${
-                data.avatar === avatar.id ? 'ring-2' : ''
-              }`}
-              style={{
-                backgroundColor: data.avatar === avatar.id ? '#e2b714' : '#1a1a2e',
-              }}
-              title={avatar.label}
-            >
-              <div className="text-2xl">{avatar.emoji}</div>
-              <div className="text-xs mt-1" style={{
-                color: data.avatar === avatar.id ? '#1a1a2e' : '#8888aa'
-              }}>
-                {avatar.label}
-              </div>
-            </button>
-          ))}
-        </div>
       </div>
 
       {/* 联系方式 */}

@@ -36,16 +36,16 @@ export default function HomePage() {
 
         <div className="mb-3">
           <div className="text-xs mb-1 flex justify-between">
-            <span>HP</span><span>230/300</span>
+            <span style={{ color: '#ff6666' }}>HP</span><span>3/5</span>
           </div>
           <div className="h-2 pixel-border" style={{ backgroundColor: '#1a1a2e' }}>
-            <div className="h-full" style={{ width: '77%', backgroundColor: '#ff4444' }} />
+            <div className="h-full" style={{ width: '60%', backgroundColor: '#ff4444' }} />
           </div>
         </div>
 
         <div className="mb-3">
           <div className="text-xs mb-1 flex justify-between">
-            <span>MP</span><span>180/300</span>
+            <span style={{ color: '#6666ff' }}>MP</span><span>3/5</span>
           </div>
           <div className="h-2 pixel-border" style={{ backgroundColor: '#1a1a2e' }}>
             <div className="h-full" style={{ width: '60%', backgroundColor: '#4444ff' }} />

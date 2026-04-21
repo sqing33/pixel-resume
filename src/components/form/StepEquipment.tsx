@@ -10,14 +10,14 @@ interface Props {
   onUpdate: (data: Partial<CharacterSheet>) => void;
 }
 
-const SLOT_INFO: Record<EquipmentSlot, { name: string; emoji: string }> = {
-  mainHand: { name: '主武器', emoji: '🗡️' },
-  offHand: { name: '副手', emoji: '🛡️' },
-  head: { name: '头盔', emoji: '👑' },
-  chest: { name: '护甲', emoji: '👕' },
-  boots: { name: '靴子', emoji: '🥾' },
-  ring: { name: '戒指', emoji: '💍' },
-  amulet: { name: '饰品', emoji: '📿' },
+const SLOT_INFO: Record<EquipmentSlot, { name: string; emoji: string; desc: string }> = {
+  mainHand: { name: '主武器', emoji: '🗡️', desc: '主力编程语言/框架' },
+  offHand: { name: '副手', emoji: '🛡️', desc: '主力 IDE/编辑器' },
+  head: { name: '头盔', emoji: '👑', desc: '操作系统' },
+  chest: { name: '护甲', emoji: '👕', desc: '版本管理工具' },
+  boots: { name: '靴子', emoji: '🥾', desc: '部署/CI-CD 工具' },
+  ring: { name: '戒指', emoji: '💍', desc: '效率工具' },
+  amulet: { name: '饰品', emoji: '📿', desc: '设计/协作工具' },
 };
 
 const SLOTS: EquipmentSlot[] = ['mainHand', 'offHand', 'head', 'chest', 'boots', 'ring', 'amulet'];
@@ -68,9 +68,14 @@ export default function StepEquipment({ data, onUpdate }: Props) {
             style={{ backgroundColor: '#1a1a2e' }}
           >
             <span className="text-xl">{SLOT_INFO[slot].emoji}</span>
-            <span className="text-xs w-16" style={{ color: '#8888aa' }}>
-              {SLOT_INFO[slot].name}
-            </span>
+            <div className="flex-1">
+              <div className="text-xs" style={{ color: '#8888aa' }}>
+                {SLOT_INFO[slot].name}
+              </div>
+              <div className="text-xs" style={{ color: '#5a5a8f' }}>
+                {SLOT_INFO[slot].desc}
+              </div>
+            </div>
 
             {isEditing ? (
               <div className="flex-1 flex gap-2">
