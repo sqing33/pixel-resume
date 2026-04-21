@@ -14,52 +14,52 @@
 
 ### 2.1 角色基本信息
 
-| RPG 元素 | 简历字段 | 说明 |
-|---|---|---|
-| **角色名 (Name)** | 姓名 | 像素字体显示，带闪烁光标效果 |
-| **称号 (Title)** | 当前职位 / 求职意向 | 如「★ 全栈炼金术士 ★」「暗影前端刺客」 |
-| **职业 (Class)** | 职业方向 | 详见 2.2 职业系统 |
-| **等级 (Level)** | 工作年限 | Lv.1 = 应届，每年 +1 级，上限 Lv.99 |
-| **像素头像 (Avatar)** | 照片 / 自选像素头像 | 提供预设像素角色 + 自定义选项 |
-| **阵营 (Alignment)** | 工作风格偏好 | 详见 2.3 阵营系统 |
-| **HP (生命值)** | 抗压能力 / 稳定性 | 用户自评 1-5 星，映射为 HP 条 |
-| **MP (魔力值)** | 创造力 / 创新能力 | 用户自评 1-5 星，映射为 MP 条 |
-| **EXP 经验条** | 当前职业经验进度 | 根据年限自动计算，展示升级进度 |
+| RPG 元素              | 简历字段            | 说明                                   |
+| --------------------- | ------------------- | -------------------------------------- |
+| **角色名 (Name)**     | 姓名                | 像素字体显示，带闪烁光标效果           |
+| **称号 (Title)**      | 当前职位 / 求职意向 | 如「★ 全栈炼金术士 ★」「暗影前端刺客」 |
+| **职业 (Class)**      | 职业方向            | 详见 2.2 职业系统                      |
+| **等级 (Level)**      | 工作年限            | Lv.1 = 应届，每年 +1 级，上限 Lv.99    |
+| **像素头像 (Avatar)** | 照片 / 自选像素头像 | 提供预设像素角色 + 自定义选项          |
+| **阵营 (Alignment)**  | 工作风格偏好        | 详见 2.3 阵营系统                      |
+| **HP (生命值)**       | 抗压能力 / 稳定性   | 用户自评 1-5 星，映射为 HP 条          |
+| **MP (魔力值)**       | 创造力 / 创新能力   | 用户自评 1-5 星，映射为 MP 条          |
+| **EXP 经验条**        | 当前职业经验进度    | 根据年限自动计算，展示升级进度         |
 
 ### 2.2 职业系统 (Class System)
 
 用户选择一个主职业，可选一个副职业，每个职业有对应的像素图标。
 
-| 职业 | 对应领域 | 像素图标 | 典型技能加成 |
-|---|---|---|---|
-| ⚔️ **战士 (Warrior)** | 后端开发 | 剑与盾 | STR+, CON+ |
-| 🧙 **法师 (Mage)** | 前端开发 | 法杖与魔法书 | INT+, DEX+ |
-| 🏹 **游侠 (Ranger)** | 全栈开发 | 弓箭 | 平衡型 |
-| 🗡️ **刺客 (Assassin)** | 安全工程师 | 双刃匕首 | DEX+, INT+ |
-| 🔧 **工匠 (Artificer)** | DevOps / 基础设施 | 锤与齿轮 | CON+, WIS+ |
-| 📖 **贤者 (Sage)** | 数据科学 / AI | 水晶球与卷轴 | INT+, WIS+ |
-| 🎨 **吟游诗人 (Bard)** | UI/UX 设计 | 竖琴 | CHA+, DEX+ |
-| 🛡️ **圣骑士 (Paladin)** | 技术经理 / TL | 圣剑与旗帜 | CHA+, STR+ |
-| 🌿 **德鲁伊 (Druid)** | 产品经理 | 自然之杖 | WIS+, CHA+ |
-| ⚗️ **炼金术士 (Alchemist)** | 测试 / QA | 药瓶与烧杯 | WIS+, CON+ |
-| 🏴 **死灵法师 (Necromancer)** | 遗留系统维护 | 骷髅法杖 | CON+, INT+ |
-| 📜 **抄写员 (Scribe)** | 技术写作 / 文档 | 羽毛笔 | WIS+, CHA+ |
+| 职业                          | 对应领域          | 像素图标     | 典型技能加成 |
+| ----------------------------- | ----------------- | ------------ | ------------ |
+| ⚔️ **战士 (Warrior)**         | 后端开发          | 剑与盾       | STR+, CON+   |
+| 🧙 **法师 (Mage)**            | 前端开发          | 法杖与魔法书 | INT+, DEX+   |
+| 🏹 **游侠 (Ranger)**          | 全栈开发          | 弓箭         | 平衡型       |
+| 🗡️ **刺客 (Assassin)**        | 安全工程师        | 双刃匕首     | DEX+, INT+   |
+| 🔧 **工匠 (Artificer)**       | DevOps / 基础设施 | 锤与齿轮     | CON+, WIS+   |
+| 📖 **贤者 (Sage)**            | 数据科学 / AI     | 水晶球与卷轴 | INT+, WIS+   |
+| 🎨 **吟游诗人 (Bard)**        | UI/UX 设计        | 竖琴         | CHA+, DEX+   |
+| 🛡️ **圣骑士 (Paladin)**       | 技术经理 / TL     | 圣剑与旗帜   | CHA+, STR+   |
+| 🌿 **德鲁伊 (Druid)**         | 产品经理          | 自然之杖     | WIS+, CHA+   |
+| ⚗️ **炼金术士 (Alchemist)**   | 测试 / QA         | 药瓶与烧杯   | WIS+, CON+   |
+| 🏴 **死灵法师 (Necromancer)** | 遗留系统维护      | 骷髅法杖     | CON+, INT+   |
+| 📜 **抄写员 (Scribe)**        | 技术写作 / 文档   | 羽毛笔       | WIS+, CHA+   |
 
 ### 2.3 阵营系统 (Alignment)
 
 借用 D&D 九宫格阵营，映射工作风格：
 
-| 阵营 | 工作风格 | 描述 |
-|---|---|---|
+| 阵营     | 工作风格          | 描述                       |
+| -------- | ----------------- | -------------------------- |
 | 守序善良 | 流程驱动·团队优先 | 严格遵守规范，乐于帮助同事 |
-| 中立善良 | 灵活务实·团队优先 | 结果导向但关心团队 |
-| 混乱善良 | 自由创新·团队优先 | 打破常规，但最终服务团队 |
-| 守序中立 | 流程驱动·专业至上 | 严格按流程办事，专注专业 |
-| 绝对中立 | 平衡务实 | 视情况灵活应对 |
-| 混乱中立 | 自由探索·独立思考 | 追求技术自由和探索 |
-| 守序邪恶 | 流程驱动·效率至上 | 用规则优化一切，冷酷高效 |
-| 中立邪恶 | 结果导向·效率至上 | 不择手段追求结果 |
-| 混乱邪恶 | 颠覆重构·效率至上 | 推翻一切重来，极致效率 |
+| 中立善良 | 灵活务实·团队优先 | 结果导向但关心团队         |
+| 混乱善良 | 自由创新·团队优先 | 打破常规，但最终服务团队   |
+| 守序中立 | 流程驱动·专业至上 | 严格按流程办事，专注专业   |
+| 绝对中立 | 平衡务实          | 视情况灵活应对             |
+| 混乱中立 | 自由探索·独立思考 | 追求技术自由和探索         |
+| 守序邪恶 | 流程驱动·效率至上 | 用规则优化一切，冷酷高效   |
+| 中立邪恶 | 结果导向·效率至上 | 不择手段追求结果           |
+| 混乱邪恶 | 颠覆重构·效率至上 | 推翻一切重来，极致效率     |
 
 > 页面展示时只显示阵营名，悬浮时弹出描述气泡。"邪恶"阵营可重命名为更友好的标签（如「效率至上」「极致理性」）避免负面观感。
 
@@ -67,14 +67,14 @@
 
 六大核心属性，用户自评 1-20 点，以雷达图 + 数值展示：
 
-| 属性 | 缩写 | 对应能力 | 评估维度 |
-|---|---|---|---|
-| **力量 (Strength)** | STR | 执行力·项目推动 | 独立承担项目、推动落地的能力 |
-| **智力 (Intelligence)** | INT | 技术深度·学习能力 | 技术理解深度、新技术上手速度 |
-| **敏捷 (Dexterity)** | DEX | 效率·适应变化 | 开发速度、应对需求变更 |
-| **体质 (Constitution)** | CON | 抗压·稳定输出 | 高压下持续输出的能力 |
-| **智慧 (Wisdom)** | WIS | 经验·决策判断 | 技术选型、架构决策能力 |
-| **魅力 (Charisma)** | CHA | 沟通·领导力 | 跨团队协作、技术布道能力 |
+| 属性                    | 缩写 | 对应能力          | 评估维度                     |
+| ----------------------- | ---- | ----------------- | ---------------------------- |
+| **力量 (Strength)**     | STR  | 执行力·项目推动   | 独立承担项目、推动落地的能力 |
+| **智力 (Intelligence)** | INT  | 技术深度·学习能力 | 技术理解深度、新技术上手速度 |
+| **敏捷 (Dexterity)**    | DEX  | 效率·适应变化     | 开发速度、应对需求变更       |
+| **体质 (Constitution)** | CON  | 抗压·稳定输出     | 高压下持续输出的能力         |
+| **智慧 (Wisdom)**       | WIS  | 经验·决策判断     | 技术选型、架构决策能力       |
+| **魅力 (Charisma)**     | CHA  | 沟通·领导力       | 跨团队协作、技术布道能力     |
 
 > 属性总点数可根据等级 (Level) 自动分配基础池，如 `基础点数 = 40 + Level * 2`，用户在池内自由分配，强制做取舍。
 
@@ -82,15 +82,15 @@
 
 将技术栈按领域分组，展示为可视化技能树：
 
-| 技能分支 | 包含技能举例 | 展示方式 |
-|---|---|---|
-| **编程语言** | TypeScript, Python, Go, Rust... | 每个技能有等级 ★☆☆ ~ ★★★★★ |
-| **前端魔法** | React, Vue, CSS, Next.js... | 树状分支图 |
-| **后端战技** | Node.js, Spring, Django... | 解锁/未解锁状态 |
-| **数据咒术** | SQL, Redis, MongoDB... | 连线表示依赖关系 |
-| **云端召唤** | AWS, Docker, K8s... | |
-| **工具精通** | Git, CI/CD, Linux... | |
-| **软技能光环** | 团队管理, 敏捷, 技术写作... | 被动技能样式 |
+| 技能分支       | 包含技能举例                    | 展示方式                   |
+| -------------- | ------------------------------- | -------------------------- |
+| **编程语言**   | TypeScript, Python, Go, Rust... | 每个技能有等级 ★☆☆ ~ ★★★★★ |
+| **前端魔法**   | React, Vue, CSS, Next.js...     | 树状分支图                 |
+| **后端战技**   | Node.js, Spring, Django...      | 解锁/未解锁状态            |
+| **数据咒术**   | SQL, Redis, MongoDB...          | 连线表示依赖关系           |
+| **云端召唤**   | AWS, Docker, K8s...             |                            |
+| **工具精通**   | Git, CI/CD, Linux...            |                            |
+| **软技能光环** | 团队管理, 敏捷, 技术写作...     | 被动技能样式               |
 
 > 技能等级：1 = 了解，2 = 熟悉，3 = 熟练，4 = 精通，5 = 大师  
 > 展示时用像素风进度条或星星
@@ -99,15 +99,15 @@
 
 常用工具/软件 → 装备槽位：
 
-| 装备槽 | 对应内容 | 像素图标风格 |
-|---|---|---|
-| 🗡️ **主武器 (Main Hand)** | 主力编程语言 / 框架 | 武器图标 |
-| 🛡️ **副手 (Off Hand)** | 主力 IDE / 编辑器 | 盾牌/法器 |
-| 👑 **头盔 (Head)** | 操作系统 | 头盔图标 |
-| 👕 **护甲 (Chest)** | 版本管理工具 | 铠甲图标 |
-| 🥾 **靴子 (Boots)** | 部署 / CI-CD 工具 | 靴子图标 |
-| 💍 **饰品 1 (Ring)** | 最喜欢的效率工具 | 戒指图标 |
-| 📿 **饰品 2 (Amulet)** | 设计 / 协作工具 | 项链图标 |
+| 装备槽                    | 对应内容            | 像素图标风格 |
+| ------------------------- | ------------------- | ------------ |
+| 🗡️ **主武器 (Main Hand)** | 主力编程语言 / 框架 | 武器图标     |
+| 🛡️ **副手 (Off Hand)**    | 主力 IDE / 编辑器   | 盾牌/法器    |
+| 👑 **头盔 (Head)**        | 操作系统            | 头盔图标     |
+| 👕 **护甲 (Chest)**       | 版本管理工具        | 铠甲图标     |
+| 🥾 **靴子 (Boots)**       | 部署 / CI-CD 工具   | 靴子图标     |
+| 💍 **饰品 1 (Ring)**      | 最喜欢的效率工具    | 戒指图标     |
+| 📿 **饰品 2 (Amulet)**    | 设计 / 协作工具     | 项链图标     |
 
 > 鼠标悬浮装备时，弹出「装备详情」卡片，显示工具版本、使用年限等信息。  
 > 装备可标记品质：白色(普通) → 绿色(优秀) → 蓝色(精良) → 紫色(史诗) → 橙色(传说)，对应熟练程度。
@@ -154,36 +154,36 @@
 
 证书、奖项、里程碑 → 解锁的成就徽章：
 
-| 成就类型 | 对应内容 | 像素徽章样式 |
-|---|---|---|
-| 🏆 **传说成就** | 重大奖项 / 专利 | 金色发光徽章 |
-| 🥇 **史诗成就** | 行业认证 (AWS SA, CKA...) | 紫色徽章 |
-| 🎖️ **稀有成就** | 竞赛获奖 / 开源贡献 | 蓝色徽章 |
-| 📛 **普通成就** | 培训证书 / 内部认可 | 绿色徽章 |
-| 🔒 **未解锁** | 留空展示进度 | 灰色锁定徽章 |
+| 成就类型        | 对应内容                  | 像素徽章样式 |
+| --------------- | ------------------------- | ------------ |
+| 🏆 **传说成就** | 重大奖项 / 专利           | 金色发光徽章 |
+| 🥇 **史诗成就** | 行业认证 (AWS SA, CKA...) | 紫色徽章     |
+| 🎖️ **稀有成就** | 竞赛获奖 / 开源贡献       | 蓝色徽章     |
+| 📛 **普通成就** | 培训证书 / 内部认可       | 绿色徽章     |
+| 🔒 **未解锁**   | 留空展示进度              | 灰色锁定徽章 |
 
 ### 2.9 公会信息 (Guild)
 
 教育背景 + 社区参与：
 
-| RPG 元素 | 简历字段 |
-|---|---|
-| **训练营 (Training Ground)** | 毕业院校 + 专业 |
-| **公会 (Guild)** | 当前 / 过往公司 |
-| **公会等级** | 公司规模（小型冒险团 / 中型佣兵团 / 大型骑士团 / 传说级公会） |
-| **冒险者协会** | 技术社区 / 开源组织 |
+| RPG 元素                     | 简历字段                                                      |
+| ---------------------------- | ------------------------------------------------------------- |
+| **训练营 (Training Ground)** | 毕业院校 + 专业                                               |
+| **公会 (Guild)**             | 当前 / 过往公司                                               |
+| **公会等级**                 | 公司规模（小型冒险团 / 中型佣兵团 / 大型骑士团 / 传说级公会） |
+| **冒险者协会**               | 技术社区 / 开源组织                                           |
 
 ### 2.10 背包/物品栏 (Inventory)
 
 作品集、链接、附件：
 
-| 物品 | 对应内容 | 说明 |
-|---|---|---|
-| 📜 **卷轴** | 博客 / 技术文章链接 | 点击跳转 |
+| 物品        | 对应内容                | 说明     |
+| ----------- | ----------------------- | -------- |
+| 📜 **卷轴** | 博客 / 技术文章链接     | 点击跳转 |
 | 🗺️ **地图** | GitHub / Portfolio 链接 | 点击跳转 |
-| 💎 **宝石** | 代表作项目 | 附简述 |
-| 📮 **信件** | 联系方式 (邮箱/电话) | |
-| 🐦 **信鸽** | 社交媒体链接 | |
+| 💎 **宝石** | 代表作项目              | 附简述   |
+| 📮 **信件** | 联系方式 (邮箱/电话)    |          |
+| 🐦 **信鸽** | 社交媒体链接            |          |
 
 ### 2.11 NPC 对话框 (自我评价)
 
@@ -242,6 +242,7 @@
 ### 4.2 各步骤表单字段
 
 #### Step 1: 基本信息 (Basic Info)
+
 - 角色名 (姓名): `string`, 必填
 - 称号 (职位/意向): `string`, 必填
 - 头像: 从预设像素头像中选择 / 上传自定义
@@ -249,28 +250,33 @@
 - 所在地: `string` (可选)
 
 #### Step 2: 职业与阵营 (Class & Alignment)
+
 - 主职业: 从职业列表单选, 必填
 - 副职业: 可选
 - 阵营: 九宫格点选
 - 等级 (工作年限): `number`, 0-99
 
 #### Step 3: 属性分配 (Stats)
+
 - 六维属性滑块, 总点数由等级决定
 - 实时雷达图预览
 - HP/MP 自评 (1-5 星)
 
 #### Step 4: 技能树 (Skills)
+
 - 分类添加技能
 - 每个技能设置等级 (1-5)
 - 支持自定义技能名
 - 从常见技能库快速选择
 
 #### Step 5: 装备栏 (Equipment)
+
 - 7 个装备槽，每个填写工具名称
 - 选择装备品质 (颜色等级)
 - 可选：使用年限
 
 #### Step 6: 任务日志 (Quest Log / Work Experience)
+
 - 动态添加多条任务
 - 每条任务：
   - 任务类型: 主线/支线/团队副本
@@ -282,6 +288,7 @@
   - 任务奖励 (成果量化): `string`
 
 #### Step 7: 成就系统 (Achievements)
+
 - 动态添加成就
 - 每条成就:
   - 成就名称: `string`
@@ -290,6 +297,7 @@
   - 描述: `string` (可选)
 
 #### Step 8: 公会信息 (Guild / Education)
+
 - 训练营 (教育经历): 可添加多条
   - 学校名: `string`
   - 专业: `string`
@@ -299,6 +307,7 @@
 - 冒险者协会 (社区): `string[]` (可选)
 
 #### Step 9: 背包物品 (Inventory / Links)
+
 - 动态添加物品
 - 每个物品:
   - 类型: 卷轴(博客)/地图(GitHub)/宝石(项目)/信件(联系)/信鸽(社交)
@@ -307,6 +316,7 @@
   - 描述: `string` (可选)
 
 #### Step 10: NPC 自述 (Bio)
+
 - 多段文本输入
 - 支持 RPG 风格化选项 (自动将普通文本转为冒险者口吻)
 - 预览对话框效果
@@ -409,30 +419,45 @@
 ```typescript
 // 职业枚举
 type CharacterClass =
-  | 'warrior' | 'mage' | 'ranger' | 'assassin'
-  | 'artificer' | 'sage' | 'bard' | 'paladin'
-  | 'druid' | 'alchemist' | 'necromancer' | 'scribe';
+  | "warrior"
+  | "mage"
+  | "ranger"
+  | "assassin"
+  | "artificer"
+  | "sage"
+  | "bard"
+  | "paladin"
+  | "druid"
+  | "alchemist"
+  | "necromancer"
+  | "scribe";
 
 // 阵营
 type Alignment =
-  | 'lawful-good' | 'neutral-good' | 'chaotic-good'
-  | 'lawful-neutral' | 'true-neutral' | 'chaotic-neutral'
-  | 'lawful-evil' | 'neutral-evil' | 'chaotic-evil';
+  | "lawful-good"
+  | "neutral-good"
+  | "chaotic-good"
+  | "lawful-neutral"
+  | "true-neutral"
+  | "chaotic-neutral"
+  | "lawful-evil"
+  | "neutral-evil"
+  | "chaotic-evil";
 
 // 装备品质
-type ItemRarity = 'common' | 'uncommon' | 'rare' | 'epic' | 'legendary';
+type ItemRarity = "common" | "uncommon" | "rare" | "epic" | "legendary";
 
 // 技能等级
 type SkillLevel = 1 | 2 | 3 | 4 | 5;
 
 // 任务类型
-type QuestType = 'main' | 'side' | 'daily' | 'raid';
+type QuestType = "main" | "side" | "daily" | "raid";
 
 // 成就等级
-type AchievementTier = 'common' | 'rare' | 'epic' | 'legendary';
+type AchievementTier = "common" | "rare" | "epic" | "legendary";
 
 // 物品类型
-type InventoryItemType = 'scroll' | 'map' | 'gem' | 'letter' | 'pigeon';
+type InventoryItemType = "scroll" | "map" | "gem" | "letter" | "pigeon";
 
 // 属性
 interface Stats {
@@ -446,7 +471,7 @@ interface Stats {
 
 // 装备
 interface Equipment {
-  slot: 'mainHand' | 'offHand' | 'head' | 'chest' | 'boots' | 'ring' | 'amulet';
+  slot: "mainHand" | "offHand" | "head" | "chest" | "boots" | "ring" | "amulet";
   name: string;
   rarity: ItemRarity;
   description?: string;
@@ -463,11 +488,11 @@ interface Skill {
 // 任务 (工作经历)
 interface Quest {
   type: QuestType;
-  title: string;       // 项目名
-  patron: string;      // 公司名
+  title: string; // 项目名
+  patron: string; // 公司名
   startDate: string;
-  endDate?: string;     // 空 = 进行中
-  difficulty: number;   // 1-5
+  endDate?: string; // 空 = 进行中
+  difficulty: number; // 1-5
   description: string[];
   rewards?: string;
 }
@@ -483,11 +508,11 @@ interface Achievement {
 // 公会 (教育/公司)
 interface Guild {
   name: string;
-  role: string;        // 专业 or 职位
+  role: string; // 专业 or 职位
   startDate: string;
   endDate?: string;
-  type: 'training' | 'guild' | 'association';
-  size?: 'small' | 'medium' | 'large' | 'legendary';
+  type: "training" | "guild" | "association";
+  size?: "small" | "medium" | "large" | "legendary";
 }
 
 // 物品
@@ -503,7 +528,7 @@ interface CharacterSheet {
   // 基本
   name: string;
   title: string;
-  avatar: string;       // 预设 ID 或自定义图片路径
+  avatar: string; // 预设 ID 或自定义图片路径
   email?: string;
   phone?: string;
   location?: string;
@@ -512,12 +537,12 @@ interface CharacterSheet {
   primaryClass: CharacterClass;
   secondaryClass?: CharacterClass;
   alignment: Alignment;
-  level: number;        // 0-99
+  level: number; // 0-99
 
   // 属性
   stats: Stats;
-  hp: number;           // 1-5
-  mp: number;           // 1-5
+  hp: number; // 1-5
+  mp: number; // 1-5
 
   // 技能 & 装备
   skills: Skill[];
@@ -530,7 +555,7 @@ interface CharacterSheet {
 
   // 其他
   inventory: InventoryItem[];
-  bio: string[];        // 多段自述
+  bio: string[]; // 多段自述
 }
 ```
 
@@ -658,8 +683,8 @@ pixel-resume/
 ```css
 /* 像素字体 */
 @font-face {
-  font-family: 'Zpix';
-  src: url('/fonts/zpix.woff2') format('woff2');
+  font-family: "Zpix";
+  src: url("/fonts/zpix.woff2") format("woff2");
 }
 
 /* 全局像素渲染 */
@@ -672,14 +697,13 @@ pixel-resume/
   box-shadow:
     /* 外边框 */
     -4px 0 0 0 #5a5a8f,
-     4px 0 0 0 #5a5a8f,
-     0 -4px 0 0 #5a5a8f,
-     0  4px 0 0 #5a5a8f,
-    /* 内边框 */
-    -2px 0 0 0 #8888c0,
-     2px 0 0 0 #8888c0,
-     0 -2px 0 0 #8888c0,
-     0  2px 0 0 #8888c0;
+    4px 0 0 0 #5a5a8f,
+    0 -4px 0 0 #5a5a8f,
+    0 4px 0 0 #5a5a8f,
+    /* 内边框 */ -2px 0 0 0 #8888c0,
+    2px 0 0 0 #8888c0,
+    0 -2px 0 0 #8888c0,
+    0 2px 0 0 #8888c0;
 }
 
 /* 品质发光效果 */
@@ -688,32 +712,41 @@ pixel-resume/
   color: #ff8c00;
 }
 @keyframes legendary-glow {
-  0%, 100% { text-shadow: 0 0 4px #ff8c00, 0 0 8px #ff6600; }
-  50% { text-shadow: 0 0 8px #ff8c00, 0 0 16px #ff6600; }
+  0%,
+  100% {
+    text-shadow:
+      0 0 4px #ff8c00,
+      0 0 8px #ff6600;
+  }
+  50% {
+    text-shadow:
+      0 0 8px #ff8c00,
+      0 0 16px #ff6600;
+  }
 }
 ```
 
 ### 9.2 数据编码 (URL 分享)
 
 ```typescript
-import pako from 'pako';
+import pako from "pako";
 
 export function encode(data: CharacterSheet): string {
   const json = JSON.stringify(data);
   const compressed = pako.deflate(json);
   // Uint8Array → base64url
   const base64 = btoa(String.fromCharCode(...compressed))
-    .replace(/\+/g, '-')
-    .replace(/\//g, '_')
-    .replace(/=+$/, '');
+    .replace(/\+/g, "-")
+    .replace(/\//g, "_")
+    .replace(/=+$/, "");
   return base64;
 }
 
 export function decode(encoded: string): CharacterSheet {
-  const base64 = encoded.replace(/-/g, '+').replace(/_/g, '/');
+  const base64 = encoded.replace(/-/g, "+").replace(/_/g, "/");
   const binary = atob(base64);
-  const bytes = Uint8Array.from(binary, c => c.charCodeAt(0));
-  const json = pako.inflate(bytes, { to: 'string' });
+  const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
+  const json = pako.inflate(bytes, { to: "string" });
   return JSON.parse(json);
 }
 ```
@@ -721,17 +754,17 @@ export function decode(encoded: string): CharacterSheet {
 ### 9.3 截图导出
 
 ```typescript
-import { toPng } from 'html-to-image';
+import { toPng } from "html-to-image";
 
 export async function exportAsImage(elementId: string) {
   const node = document.getElementById(elementId);
   if (!node) return;
   const dataUrl = await toPng(node, {
     pixelRatio: 2,
-    backgroundColor: '#1a1a2e',
+    backgroundColor: "#1a1a2e",
   });
-  const link = document.createElement('a');
-  link.download = 'my-rpg-resume.png';
+  const link = document.createElement("a");
+  link.download = "my-rpg-resume.png";
   link.href = dataUrl;
   link.click();
 }
@@ -756,8 +789,8 @@ export async function exportAsImage(elementId: string) {
     "next": "^15",
     "react": "^19",
     "react-dom": "^19",
-    "pako": "^2.1",            // gzip 压缩
-    "html-to-image": "^1.11"   // 截图导出
+    "pako": "^2.1", // gzip 压缩
+    "html-to-image": "^1.11" // 截图导出
   },
   "devDependencies": {
     "typescript": "^5.7",
@@ -777,6 +810,7 @@ export async function exportAsImage(elementId: string) {
 ## 11. 实施阶段
 
 ### Phase 1: 基础搭建
+
 - [ ] 初始化 Next.js 项目 + Tailwind 配置
 - [ ] 集成像素字体 (Zpix + Press Start 2P)
 - [ ] 搭建像素风基础 UI 组件库 (PixelBorder, PixelButton, PixelInput 等)
@@ -784,6 +818,7 @@ export async function exportAsImage(elementId: string) {
 - [ ] 配置路由结构
 
 ### Phase 2: 表单系统
+
 - [ ] 实现分步表单框架 (进度条, 步骤切换)
 - [ ] 逐步实现 10 个表单步骤组件
 - [ ] 实现 localStorage 自动保存
@@ -791,6 +826,7 @@ export async function exportAsImage(elementId: string) {
 - [ ] 技能选择器 (预设库 + 自定义)
 
 ### Phase 3: 角色面板
+
 - [ ] 实现角色面板主布局
 - [ ] 头部区域 (头像 + 基本信息 + HP/MP/EXP 条)
 - [ ] 属性雷达图 (Canvas)
@@ -803,12 +839,14 @@ export async function exportAsImage(elementId: string) {
 - [ ] NPC 对话框 (自述)
 
 ### Phase 4: 分享 & 导出
+
 - [ ] 实现数据编码/解码 (gzip + base64url)
 - [ ] 分享链接生成
 - [ ] 截图导出 (html-to-image)
 - [ ] 复制链接按钮
 
 ### Phase 5: 打磨
+
 - [ ] 像素风动画效果 (HP/MP 条, 成就解锁, 品质发光)
 - [ ] 页面过渡动画
 - [ ] 移动端适配
